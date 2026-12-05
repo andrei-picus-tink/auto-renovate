@@ -40,11 +40,11 @@ importers:
         specifier: 22.20.5
         version: 22.20.5
       '@types/react':
-        specifier: 17.0.93
-        version: 17.0.93
+        specifier: 17.0.94
+        version: 17.0.94
       '@types/react-dom':
         specifier: 17.0.26
-        version: 17.0.26(@types/react@17.0.93)
+        version: 17.0.26(@types/react@17.0.94)
       '@types/yargs':
         specifier: 17.0.35
         version: 17.0.35
@@ -140,7 +140,7 @@ importers:
         version: 8.3.0(@types/node@22.20.5)
       vite-plugin-checker:
         specifier: 0.14.1
-        version: 0.14.1(eslint@8.57.1(supports-color@8.1.1))(meow@14.1.0)(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5))
+        version: 0.14.1(eslint@8.57.1(supports-color@8.1.1))(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5))
       vite-plugin-ejs:
         specifier: 2.0.0
         version: 2.0.0(ejs@6.0.1)(vite@8.3.0(@types/node@22.20.5))
@@ -1329,8 +1329,8 @@ packages:
     peerDependencies:
       '@types/react': ^17.0.0
 
-  '@types/react@17.0.93':
-    resolution: {integrity: sha512-KM4Ty/ZTLZupiYxZVAlP+InNJS3De6uBMdq0ePa6/04+eG9Y7ftnWfst1xTLQ5rwAhgHwQ4momt/O4KepdGBTw==}
+  '@types/react@17.0.94':
+    resolution: {integrity: sha512-TQlmXBtYaxrixGTQOiNFRNgG3eyj8H7St/YtrcHChMHy5WT81Rt8WMfMhXoFez3UG/YTNXckvhmAKBcmlEyOlQ==}
 
   '@types/scheduler@0.16.8':
     resolution: {integrity: sha512-WZLiwShhwLRmeV6zH+GkbOFT6Z6VklCItrDioxUnv+u4Ll+8vKeFySoFyK/0ctcRpOmwAicELfmys1sDc/Rw+A==}
@@ -3442,10 +3442,6 @@ packages:
 
   mdn-data@2.27.1:
     resolution: {integrity: sha512-9Yubnt3e8A0OKwxYSXyhLymGW4sCufcLG6VdiDdUGVkPhpqLxlvP5vl1983gQjJl3tqbrM731mjaZaP68AgosQ==}
-
-  meow@14.1.0:
-    resolution: {integrity: sha512-EDYo6VlmtnumlcBCbh1gLJ//9jvM/ndXHfVXIFrZVr6fGcwTUyCTFNTLCKuY3ffbK8L/+3Mzqnd58RojiZqHVw==}
-    engines: {node: '>=20'}
 
   merge-stream@2.0.0:
     resolution: {integrity: sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w==}
@@ -6035,11 +6031,11 @@ snapshots:
 
   '@types/prop-types@15.7.12': {}
 
-  '@types/react-dom@17.0.26(@types/react@17.0.93)':
+  '@types/react-dom@17.0.26(@types/react@17.0.94)':
     dependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.94
 
-  '@types/react@17.0.93':
+  '@types/react@17.0.94':
     dependencies:
       '@types/prop-types': 15.7.12
       '@types/scheduler': 0.16.8
@@ -8711,9 +8707,6 @@ snapshots:
 
   mdn-data@2.27.1: {}
 
-  meow@14.1.0:
-    optional: true
-
   merge-stream@2.0.0: {}
 
   micromatch@4.0.7:
@@ -9899,7 +9892,7 @@ snapshots:
       spdx-correct: 3.2.0
       spdx-expression-parse: 3.0.1
 
-  vite-plugin-checker@0.14.1(eslint@8.57.1(supports-color@8.1.1))(meow@14.1.0)(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5)):
+  vite-plugin-checker@0.14.1(eslint@8.57.1(supports-color@8.1.1))(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5)):
     dependencies:
       '@babel/code-frame': 7.29.0
       chokidar: 5.0.0
@@ -9911,7 +9904,6 @@ snapshots:
       vite: 8.3.0(@types/node@22.20.5)
     optionalDependencies:
       eslint: 8.57.1(supports-color@8.1.1)
-      meow: 14.1.0
       optionator: 0.9.4
       stylelint: 18.1.0
       typescript: 5.9.3
