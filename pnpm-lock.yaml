@@ -58,8 +58,8 @@ importers:
         specifier: 6.3.0
         version: 6.3.0(vite@8.3.0(@types/node@22.20.5))
       dotenv:
-        specifier: 18.0.7
-        version: 18.0.7
+        specifier: 18.0.10
+        version: 18.0.10
       eslint:
         specifier: 8.57.1
         version: 8.57.1(supports-color@8.1.1)
@@ -140,7 +140,7 @@ importers:
         version: 8.3.0(@types/node@22.20.5)
       vite-plugin-checker:
         specifier: 0.14.1
-        version: 0.14.1(eslint@8.57.1(supports-color@8.1.1))(meow@14.1.0)(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5))
+        version: 0.14.1(eslint@8.57.1(supports-color@8.1.1))(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5))
       vite-plugin-ejs:
         specifier: 2.0.0
         version: 2.0.0(ejs@6.0.1)(vite@8.3.0(@types/node@22.20.5))
@@ -2153,8 +2153,8 @@ packages:
     resolution: {integrity: sha512-nI4U3TottKAcAD9LLud4Cb7b2QztQMUEfHbvhTH09bqXTxnSie8WnjPALV/WMCrJZ6UV/qHJ6L03OqO3LcdYZw==}
     engines: {node: '>=12'}
 
-  dotenv@18.0.7:
-    resolution: {integrity: sha512-QEvMEF8ca3GNZJJnAbOgxpj5ULhBvnMcURp+XKrtvqFNPgjBvYoswQ0Jl2cO7JzCjxZjJhr9ZuIEhlrRxMft/Q==}
+  dotenv@18.0.10:
+    resolution: {integrity: sha512-89FAA1xchzK2mxVWdr5F/0rldwiueXs6zJM86rO66EzekR1iBdiXRthyG+m5GvkJaFH3C2LESzamTkgndmLT2A==}
     engines: {node: '>=12'}
     hasBin: true
 
@@ -3442,10 +3442,6 @@ packages:
 
   mdn-data@2.27.1:
     resolution: {integrity: sha512-9Yubnt3e8A0OKwxYSXyhLymGW4sCufcLG6VdiDdUGVkPhpqLxlvP5vl1983gQjJl3tqbrM731mjaZaP68AgosQ==}
-
-  meow@14.1.0:
-    resolution: {integrity: sha512-EDYo6VlmtnumlcBCbh1gLJ//9jvM/ndXHfVXIFrZVr6fGcwTUyCTFNTLCKuY3ffbK8L/+3Mzqnd58RojiZqHVw==}
-    engines: {node: '>=20'}
 
   merge-stream@2.0.0:
     resolution: {integrity: sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w==}
@@ -6850,7 +6846,7 @@ snapshots:
 
   dotenv@17.4.2: {}
 
-  dotenv@18.0.7: {}
+  dotenv@18.0.10: {}
 
   dunder-proto@1.0.1:
     dependencies:
@@ -8711,9 +8707,6 @@ snapshots:
 
   mdn-data@2.27.1: {}
 
-  meow@14.1.0:
-    optional: true
-
   merge-stream@2.0.0: {}
 
   micromatch@4.0.7:
@@ -9899,7 +9892,7 @@ snapshots:
       spdx-correct: 3.2.0
       spdx-expression-parse: 3.0.1
 
-  vite-plugin-checker@0.14.1(eslint@8.57.1(supports-color@8.1.1))(meow@14.1.0)(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5)):
+  vite-plugin-checker@0.14.1(eslint@8.57.1(supports-color@8.1.1))(optionator@0.9.4)(stylelint@18.1.0)(typescript@5.9.3)(vite@8.3.0(@types/node@22.20.5)):
     dependencies:
       '@babel/code-frame': 7.29.0
       chokidar: 5.0.0
@@ -9911,7 +9904,6 @@ snapshots:
       vite: 8.3.0(@types/node@22.20.5)
     optionalDependencies:
       eslint: 8.57.1(supports-color@8.1.1)
-      meow: 14.1.0
       optionator: 0.9.4
       stylelint: 18.1.0
       typescript: 5.9.3
