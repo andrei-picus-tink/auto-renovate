@@ -40,11 +40,11 @@ importers:
         specifier: 22.20.5
         version: 22.20.5
       '@types/react':
-        specifier: 17.0.93
-        version: 17.0.93
+        specifier: 17.0.95
+        version: 17.0.95
       '@types/react-dom':
         specifier: 17.0.26
-        version: 17.0.26(@types/react@17.0.93)
+        version: 17.0.26(@types/react@17.0.95)
       '@types/yargs':
         specifier: 17.0.35
         version: 17.0.35
@@ -1343,8 +1343,8 @@ packages:
     peerDependencies:
       '@types/react': ^17.0.0
 
-  '@types/react@17.0.93':
-    resolution: {integrity: sha512-KM4Ty/ZTLZupiYxZVAlP+InNJS3De6uBMdq0ePa6/04+eG9Y7ftnWfst1xTLQ5rwAhgHwQ4momt/O4KepdGBTw==}
+  '@types/react@17.0.95':
+    resolution: {integrity: sha512-En4TQ6MYrHTxaaSg+T9Bn0pUvkff2jDVDqgabZNhNDSZm3qlNBJNUTjiUOK+LqR6j00c/OdXqWcPp4RIYKHKtg==}
 
   '@types/scheduler@0.16.8':
     resolution: {integrity: sha512-WZLiwShhwLRmeV6zH+GkbOFT6Z6VklCItrDioxUnv+u4Ll+8vKeFySoFyK/0ctcRpOmwAicELfmys1sDc/Rw+A==}
@@ -3324,6 +3324,7 @@ packages:
 
   license-checker@25.0.1:
     resolution: {integrity: sha512-mET5AIwl7MR2IAKYYoVBBpV0OnkKQ1xGj2IMMeEFIs42QAkEVjRtFZGWmQ28WeU7MP779iAgOaOy93Mn44mn6g==}
+    deprecated: "This package has been\_deprecated. Please switch to @lizenz/checker."
     hasBin: true
 
   lightningcss-android-arm64@1.33.0:
@@ -6073,11 +6074,11 @@ snapshots:
 
   '@types/prop-types@15.7.12': {}
 
-  '@types/react-dom@17.0.26(@types/react@17.0.93)':
+  '@types/react-dom@17.0.26(@types/react@17.0.95)':
     dependencies:
-      '@types/react': 17.0.93
+      '@types/react': 17.0.95
 
-  '@types/react@17.0.93':
+  '@types/react@17.0.95':
     dependencies:
       '@types/prop-types': 15.7.12
       '@types/scheduler': 0.16.8
